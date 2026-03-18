@@ -1,0 +1,125 @@
+GITHUB CONTRIBUTION & TECHNOLOGY DEVELOPMENT
+1. Purpose
+
+To define how ATR builds, shares, and maintains technology in a collaborative, open, and scalable way.
+
+2. Scope
+
+Applies to:
+
+All repositories under ATR
+
+All contributors
+
+All technical projects
+
+3. Core Principles
+
+Open Creation: Anyone can build
+
+Collective Ownership: Projects belong to ATR but anyone can use technology library for personal or professional projects
+
+Transparency: All work is visible
+
+Quality: Contributions must meet standards
+
+4. Github Structure
+
+ATR GitHub Organization will include:
+
+/projects → Production-ready tools
+
+/library → Reusable tech 
+
+5. Project Creation
+
+Any member may:
+
+- Create a repository
+
+- Propose a project
+
+Requirements:
+
+- Clear name
+
+- README file
+
+- Purpose statement
+
+6. Contribution Workflow
+Step 1: Create Branch or Fork
+
+Naming convention:
+
+feature/…
+
+fix/…
+
+docs/…
+
+Step 2: Develop
+
+Write clean, understandable code
+
+Follow project guidelines
+
+
+7. Code Standards
+
+- All projects must include:
+
+- README.md
+
+- Setup instructions
+
+- Clear documentation
+
+8. Project Ownership Model
+
+Creator = steward
+
+No individual ownership
+
+
+9. Issue Management
+
+Issues must include:
+
+- Title
+
+- Description
+
+- Labels:
+
+- bug
+
+- feature
+
+- beginner-friendly
+
+10. Security Requirements
+
+- No exposed API keys
+
+- No sensitive data in repos
+
+- Secrets stored securely
+
+11. Removal or Archiving of Projects
+
+Projects may be:
+
+- Archived (inactive)
+
+- Removed (by vote)
+
+12. Enforcement
+
+Violations may result in:
+
+- PR rejection
+
+- Access restriction
+
+- Removal vote (if severe)
